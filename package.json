@@ -1,0 +1,23 @@
+{
+  "name": "inngest-bot",
+  "version": "1.0.0",
+  "description": "Inngest-powered automation bot for Salim Automates",
+  "type": "module",
+  "main": "src/serve.ts",
+  "scripts": {
+    "dev": "inngest-cli dev",
+    "start": "tsx src/serve.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "inngest": "latest",
+    "dotenv": "latest",
+    "express": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/express": "latest",
+    "typescript": "latest",
+    "tsx": "latest"
+  }
+}
